@@ -6,6 +6,8 @@ I like figuring out where growth gets stuck, acquisition, conversion, lifecycle,
 
 Outside of work, I’m usually playing tennis or at the gym, learning to kitesurf, snowboarding in winter whenever I get the chance, cooking something unnecessarily elaborate, or finding an excuse to travel somewhere.
 
+Check my portfolio her: https://matssch.online/
+
 ---
 
 ## Currently
