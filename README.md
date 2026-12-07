@@ -1,6 +1,6 @@
 ## Hi, I'm Mats
 
-**Growth marketer focused on demand generation, performance and building better funnels.**
+**Senior Digital Marketer focused on demand generation, performance and building better funnels.**
 
 I like figuring out where growth gets stuck, acquisition, conversion, lifecycle, positioning or the handover to Sales and then actually fixing it. I've worked across paid acquisition, CRO, CRM, SEO, customer journeys and marketing strategy, managing €650K+ annual marketing budgets and leading marketing in a multi-brand environment.
 
